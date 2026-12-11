@@ -1,0 +1,22 @@
+@charset "utf-8";
+
+body {
+	background-color: #FFE8EF;
+}
+h1{
+	color: #877666;
+	text-decoration-line: underline;
+	text-transform: lowercase;
+	font-family:"Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", "DejaVu Sans", Verdana, "sans-serif";
+	
+	
+}
+img{
+	width: 175px;
+	border: 15px dotted lightgoldenrodyellow;
+	border-radius: 50%
+}
+img:hover{
+	border:20px dotted lightpink;
+	width: 200px;
+}
